@@ -15786,5 +15786,185 @@
       "duracao_total_min": 470
     },
     "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "GRU",
+    "hub_nome": "São Paulo",
+    "data_ida": "2027-01-12",
+    "data_volta": "2027-01-22",
+    "destino": "MIA",
+    "preco_internacional_brl": 26332.0,
+    "preco_domestico_brl": 8125.0,
+    "preco_total_brl": 34457.0,
+    "preco_medio_passageiro_brl": 8614.25,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "GRU",
+          "de_nome": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+          "partida": "2027-01-12 23:15",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-13 05:45",
+          "cia": "American",
+          "voo": "AA 930",
+          "duracao_min": 510
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 510
+    },
+    "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "GRU",
+    "hub_nome": "São Paulo",
+    "data_ida": "2027-01-10",
+    "data_volta": "2027-01-20",
+    "destino": "MIA",
+    "preco_internacional_brl": 32128.0,
+    "preco_domestico_brl": 8125.0,
+    "preco_total_brl": 40253.0,
+    "preco_medio_passageiro_brl": 10063.25,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "GRU",
+          "de_nome": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+          "partida": "2027-01-10 10:15",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-10 16:40",
+          "cia": "LATAM",
+          "voo": "LA 8194",
+          "duracao_min": 505
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 505
+    },
+    "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "BSB",
+    "hub_nome": "Brasília",
+    "data_ida": "2027-01-10",
+    "data_volta": "2027-01-20",
+    "destino": "MIA",
+    "preco_internacional_brl": 35385.0,
+    "preco_domestico_brl": 6670.0,
+    "preco_total_brl": 42055.0,
+    "preco_medio_passageiro_brl": 10513.75,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "BSB",
+          "de_nome": "Aeroporto Internacional de Brasília - Presidente Juscelino Kubitschek",
+          "partida": "2027-01-10 09:55",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-10 15:45",
+          "cia": "Gol",
+          "voo": "G3 7748",
+          "duracao_min": 470
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 470
+    },
+    "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "BSB",
+    "hub_nome": "Brasília",
+    "data_ida": "2027-01-08",
+    "data_volta": "2027-01-18",
+    "destino": "MIA",
+    "preco_internacional_brl": 35939.0,
+    "preco_domestico_brl": 6670.0,
+    "preco_total_brl": 42609.0,
+    "preco_medio_passageiro_brl": 10652.25,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "BSB",
+          "de_nome": "Aeroporto Internacional de Brasília - Presidente Juscelino Kubitschek",
+          "partida": "2027-01-08 09:55",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-08 15:45",
+          "cia": "Gol",
+          "voo": "G3 7748",
+          "duracao_min": 470
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 470
+    },
+    "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "BSB",
+    "hub_nome": "Brasília",
+    "data_ida": "2027-01-12",
+    "data_volta": "2027-01-22",
+    "destino": "MIA",
+    "preco_internacional_brl": 38294.0,
+    "preco_domestico_brl": 6670.0,
+    "preco_total_brl": 44964.0,
+    "preco_medio_passageiro_brl": 11241.0,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "BSB",
+          "de_nome": "Aeroporto Internacional de Brasília - Presidente Juscelino Kubitschek",
+          "partida": "2027-01-12 09:55",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-12 15:45",
+          "cia": "Gol",
+          "voo": "G3 7748",
+          "duracao_min": 470
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 470
+    },
+    "fonte": "google_flights_serpapi"
+  },
+  {
+    "data_busca": "2026-12-10",
+    "hub": "GRU",
+    "hub_nome": "São Paulo",
+    "data_ida": "2027-01-08",
+    "data_volta": "2027-01-18",
+    "destino": "MIA",
+    "preco_internacional_brl": 40417.0,
+    "preco_domestico_brl": 8125.0,
+    "preco_total_brl": 48542.0,
+    "preco_medio_passageiro_brl": 12135.5,
+    "detalhes_ida": {
+      "segmentos": [
+        {
+          "de": "GRU",
+          "de_nome": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+          "partida": "2027-01-08 00:05",
+          "para": "MIA",
+          "para_nome": "Aeroporto Internacional de Miami",
+          "chegada": "2027-01-08 06:45",
+          "cia": "American",
+          "voo": "AA 906",
+          "duracao_min": 520
+        }
+      ],
+      "layovers": [],
+      "duracao_total_min": 520
+    },
+    "fonte": "google_flights_serpapi"
   }
 ]
